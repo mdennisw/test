@@ -6,8 +6,8 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: #1a1a2e;
-    color: #eee;
+    background: #000;
+    color: #fff;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -21,13 +21,14 @@ body {
 h1 {
     font-size: 2.5rem;
     margin-bottom: 20px;
-    color: #e94560;
+    color: #fff;
 }
 
 #status {
     font-size: 1.2rem;
     margin-bottom: 20px;
     min-height: 1.5em;
+    color: #ccc;
 }
 
 .board {
@@ -40,7 +41,8 @@ h1 {
 }
 
 .cell {
-    background: #16213e;
+    background: #111;
+    border: 2px solid #333;
     border-radius: 8px;
     display: flex;
     align-items: center;
@@ -53,20 +55,22 @@ h1 {
 }
 
 .cell:hover:not(.taken) {
-    background: #0f3460;
+    background: #222;
+    border-color: #fff;
     transform: scale(1.05);
 }
 
 .cell.x {
-    color: #e94560;
+    color: #fff;
 }
 
 .cell.o {
-    color: #4ecca3;
+    color: #aaa;
 }
 
 .cell.winning {
-    background: #0f3460;
+    background: #333;
+    border-color: #fff;
     animation: pulse 0.5s ease-in-out;
 }
 
@@ -77,17 +81,18 @@ h1 {
 }
 
 #restart {
-    background: #e94560;
-    color: white;
+    background: #fff;
+    color: #000;
     border: none;
     padding: 12px 30px;
     font-size: 1rem;
+    font-weight: bold;
     border-radius: 6px;
     cursor: pointer;
     transition: background 0.2s, transform 0.1s;
 }
 
 #restart:hover {
-    background: #c73652;
+    background: #ccc;
     transform: scale(1.05);
 }
